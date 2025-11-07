@@ -1,0 +1,50 @@
+/* Đặt nền và căn giữa */
+body {
+    background-color: skyblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* Hiệu ứng xuất hiện nhẹ cho tiêu đề */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* H1 — chữ trắng, đổ bóng, hiệu ứng xuất hiện */
+h1 {
+    color: #070707;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 1s ease-out;
+}
+
+/* H2 — nghiêng nhẹ, sáng hơn, có hiệu ứng rung vui */
+h2 {
+    color: #0a0a0b;
+    font-style: italic;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
+    margin-top: 10px;
+    animation: bounce 1.5s infinite ease-in-out;
+}
+
+/* Hiệu ứng rung vui cho h2 */
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
